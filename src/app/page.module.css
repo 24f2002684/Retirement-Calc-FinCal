@@ -1,0 +1,147 @@
+.container {
+  max-width: 900px;
+  margin: 0 auto;
+  padding: 3rem 1.5rem;
+}
+
+.header {
+  text-align: center;
+  margin-bottom: 3rem;
+}
+
+.title {
+  color: var(--primary-blue);
+  font-size: 2.5rem;
+  font-weight: 700;
+  margin-bottom: 0.5rem;
+}
+
+.subtitle {
+  color: var(--neutral-grey);
+  font-size: 1.1rem;
+}
+
+.mainGrid {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 2rem;
+}
+
+@media (min-width: 768px) {
+  .mainGrid {
+    grid-template-columns: 1fr 1fr;
+  }
+}
+
+.card {
+  background: var(--card-bg);
+  border: 1px solid var(--border-color);
+  border-radius: 8px;
+  padding: 2rem;
+  box-shadow: 0 4px 6px rgba(0, 0, 0, 0.05);
+}
+
+.sectionTitle {
+  color: var(--primary-red);
+  margin-bottom: 1.5rem;
+  font-size: 1.5rem;
+  font-weight: 600;
+  border-bottom: 2px solid var(--border-color);
+  padding-bottom: 0.5rem;
+}
+
+.formGroup {
+  margin-bottom: 1.5rem;
+  display: flex;
+  flex-direction: column;
+}
+
+.label {
+  font-weight: 600;
+  margin-bottom: 0.5rem;
+  color: var(--foreground);
+}
+
+.inputWrapper {
+  position: relative;
+  display: flex;
+  align-items: center;
+}
+
+.input {
+  width: 100%;
+  font-family: inherit;
+  padding: 0.75rem;
+  border: 1px solid var(--border-color);
+  border-radius: 4px;
+  background: var(--input-bg);
+  color: var(--foreground);
+  font-size: 1rem;
+  transition: border-color 0.2s, box-shadow 0.2s;
+}
+
+.inputWithPrefix {
+  padding-left: 2rem;
+}
+
+.inputWithSuffix {
+  padding-right: 2rem;
+}
+
+.prefix, .suffix {
+  position: absolute;
+  color: var(--neutral-grey);
+  font-weight: 500;
+  pointer-events: none;
+}
+
+.prefix {
+  left: 0.75rem;
+}
+
+.suffix {
+  right: 0.75rem;
+}
+
+.input:focus {
+  outline: none;
+  border-color: var(--primary-blue);
+  box-shadow: 0 0 0 2px rgba(34, 76, 135, 0.2);
+}
+
+.resultBox {
+  margin-bottom: 2rem;
+  padding: 1.5rem;
+  background-color: rgba(34, 76, 135, 0.05);
+  border-radius: 8px;
+  border-left: 4px solid var(--primary-blue);
+}
+
+.resultLabel {
+  font-size: 0.95rem;
+  color: var(--foreground);
+  font-weight: 600;
+  margin-bottom: 0.5rem;
+}
+
+.resultValue {
+  font-size: 2.25rem;
+  font-weight: 700;
+  color: var(--primary-blue);
+}
+
+.assumptionsNote {
+  font-size: 0.9rem;
+  color: var(--neutral-grey);
+  margin-top: 2rem;
+  font-style: italic;
+}
+
+.footer {
+  margin-top: 4rem;
+  padding-top: 2rem;
+  border-top: 1px solid var(--border-color);
+  font-size: 0.85rem;
+  color: var(--neutral-grey);
+  line-height: 1.6;
+}
